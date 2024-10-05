@@ -1,2 +1,2 @@
-[1) Home](https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/wiki)
+[1) Home](https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/wiki)<br>
 [2) Site Palette](https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/wiki/Site-Palette)
